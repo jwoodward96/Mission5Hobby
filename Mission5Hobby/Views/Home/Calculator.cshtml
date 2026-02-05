@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Tutoring Calculator";
+}
+
+<h2>Weightlifting Tutoring Cost Calculator</h2>
+
+<label>Number of Hours:</label>
+<br />
+<input type="number" id="hours" min="1" />
+<br />
+<br />
+
+<label>Hourly Rate ($):</label>
+<br />
+<input type="text" id="rate" value="40" readonly />
+<br />
+<br />
+
+<button id="calculateBtn">Calculate Total</button>
+<br />
+<br />
+
+<label>Total Cost:</label>
+<br />
+<input type="text" id="total" readonly />
+<br />
+<br />
+
+<a asp-controller="Home" asp-action="Index">Back to Home</a>
